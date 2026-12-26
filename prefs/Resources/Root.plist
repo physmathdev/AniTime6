@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>title</key>
+    <string>AniTime6</string>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>General</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>Enabled</string>
+            <key>key</key>
+            <string>enabled</string>
+            <key>defaults</key>
+            <string>com.physmath.anitime6</string>
+            <key>default</key>
+            <true/>
+            <key>PostNotification</key>
+            <string>com.physmath.anitime6/preferences.changed</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>Display</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Animation Style</string>
+            <key>key</key>
+            <string>style</string>
+            <key>defaults</key>
+            <string>com.physmath.anitime6</string>
+            <key>default</key>
+            <string>animated</string>
+            <key>validValues</key>
+            <array>
+                <string>animated</string>
+                <string>static</string>
+            </array>
+            <key>validTitles</key>
+            <array>
+                <string>Animated</string>
+                <string>Static</string>
+            </array>
+            <key>PostNotification</key>
+            <string>com.physmath.anitime6/preferences.changed</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Clock Size</string>
+            <key>key</key>
+            <string>clockSize</string>
+            <key>defaults</key>
+            <string>com.physmath.anitime6</string>
+            <key>default</key>
+            <string>normal</string>
+            <key>validValues</key>
+            <array>
+                <string>small</string>
+                <string>compact</string>
+                <string>normal</string>
+            </array>
+            <key>validTitles</key>
+            <array>
+                <string>Small</string>
+                <string>Compact</string>
+                <string>Normal</string>
+            </array>
+            <key>PostNotification</key>
+            <string>com.physmath.anitime6/preferences.changed</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Digit Spacing</string>
+            <key>key</key>
+            <string>spacing</string>
+            <key>defaults</key>
+            <string>com.physmath.anitime6</string>
+            <key>default</key>
+            <string>normal</string>
+            <key>validValues</key>
+            <array>
+                <string>veryTight</string>
+                <string>tight</string>
+                <string>normal</string>
+                <string>wide</string>
+            </array>
+            <key>validTitles</key>
+            <array>
+                <string>Very Tight</string>
+                <string>Tight</string>
+                <string>Normal</string>
+                <string>Wide</string>
+            </array>
+            <key>PostNotification</key>
+            <string>com.physmath.anitime6/preferences.changed</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>Hide Date</string>
+            <key>key</key>
+            <string>hideDate</string>
+            <key>defaults</key>
+            <string>com.physmath.anitime6</string>
+            <key>default</key>
+            <false/>
+            <key>PostNotification</key>
+            <string>com.physmath.anitime6/preferences.changed</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>Time</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Time Format</string>
+            <key>key</key>
+            <string>timeFormat</string>
+            <key>defaults</key>
+            <string>com.physmath.anitime6</string>
+            <key>default</key>
+            <string>24h</string>
+            <key>validValues</key>
+            <array>
+                <string>24h</string>
+                <string>12h</string>
+            </array>
+            <key>validTitles</key>
+            <array>
+                <string>24-Hour (13:30)</string>
+                <string>12-Hour (01:30)</string>
+            </array>
+            <key>PostNotification</key>
+            <string>com.physmath.anitime6/preferences.changed</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>footerText</key>
+            <string>AniTime6 — iOS 6 port of AniTime. Changes apply immediately.</string>
+        </dict>
+    </array>
+</dict>
+</plist>
